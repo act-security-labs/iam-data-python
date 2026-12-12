@@ -1,6 +1,6 @@
 [project]
 name = "iamdata"
-version = "0.1.202612111"
+version = "0.1.202612121"
 authors = [
   { name="David Kerber", email="dave@cloudcopilot.io" },
 ]
